@@ -33,7 +33,7 @@ Izrada u prvom milestoneu podijeljena je u dva glavna dijela:
 
 | Ortografski prikaz biblioteke modula | Perspektivni prikaz pojedinačnih segmenata |
 | :---: | :---: |
-| ![Ortografski prikaz modula](Corridors.png) | ![Perspektivni prikaz modula](Corridors_Side.jpg) |
+| ![Ortografski prikaz modula](Corridors.png) | ![Perspektivni prikaz modula](Corridors_Side.png) |
 
 ### Detalj osnovnog presjeka i profila tunela
 
@@ -55,4 +55,4 @@ Rezultat prvog milestonea je funkcionalan, parametarski upravljiv sustav primarn
 
 ### Primjer proceduralno generiranog sustava hodnika
 
-![Proceduralno generirani kompleks hodnika](SampleOfProceduralGeneration.jpg)
+![Proceduralno generirani kompleks hodnika](SampleOfProceduralGeneration.png)
