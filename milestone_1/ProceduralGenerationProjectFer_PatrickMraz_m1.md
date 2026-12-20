@@ -47,7 +47,9 @@ U trenutnoj verziji modela izloženi su sljedeći ključni parametri za upravlja
 
 * **Širina i visina hodnika (*Corridor Width & Height*):** Omogućuje skaliranje i prilagodbu unutarnjih proporcija zidnih, podnih i stropnih panela.
 
-* **Dubina kosina i okvira (*Panel Bevel / Inset Depth*):** Kontrolira izraženost *hard-surface* detalja i strukturalnih rebara na primarnoj ljusci.
+* **Dubina kosina i okvira (*Panel Bevel / Inset Depth*):** Kontrolira izraženost *hard-surface* detalja i strukturalnih rebara na primarnoj ljusci. (Ovo je odlučeno da neće biti implementirano jer je suvišno s obzirom na trenutni dizajn tunela.)
+
+![Postavke geometry nodes modifikatora](GN_Settings.png)
 
 ## 5. Rezultat
 
